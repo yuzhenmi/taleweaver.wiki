@@ -33,4 +33,4 @@ The layout process breaks down the render tree into a tree of various types of b
 
 ## View
 
-The layout tree describes the physical dimensions of the document, but the document is still not displayed on the device. A view tree gets constructed from the layout tree and displays the document on the device.
+The layout tree describes the physical dimensions of the document, but the document is still not displayed on the device. A view tree gets constructed from the layout tree and binds to the device's display.
