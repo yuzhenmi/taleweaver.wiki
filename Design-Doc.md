@@ -5,7 +5,7 @@ The author (yuzhenmi) has no prior experience building a WYSIWYG editor. The des
 
 ## Tokens
 
-The persistent document state is fully defined by an array of tokens. A token can be an opening tag of an element in the document model, a closing tag, or a text character. This is similar to how browsers work, where HTML is parsed into tokens. An opening tag token can also contain additional attributes that describe the document element model.
+The persistent document state is fully defined by an array of tokens. A token can be an opening tag of an element in the document model, a closing tag, or a text character. This is similar to how browsers work, where HTML is parsed into tokens. An opening tag token can also contain additional attributes that describe the document model element.
 
 The advantage of representing the document state as an array of tokens is that transformations can be easily described through inserts and deletions. Whereas with a tree data structure, additional operation types must be introduced to properly manipulate the tree.
 
