@@ -16,7 +16,7 @@ When a document is initialized, tokens are constructed from the document markup 
 
 While tokens are useful for applying state transformations, they are not convenient for accessing elements in the document. In a simple document, there may be paragraph elements, and text elements within each paragraph element. To easily traverse the hierarchical structure of elements, it is more useful to describe the document as a tree, where each element is described as a node in the tree.
 
-To process of building a model tree from an array of tokens is carried out by a model parser. As input, the model parser accepts a token array and a document (the root node of the model tree). The goal is to apply the state described by the token array to the document. This is implemented as a state machine where the model parser traverses through the tokens and applies changes to the document as needed.
+The process of building a model tree from an array of tokens is carried out by a model parser. As input, the model parser accepts a token array and a document (the root node of the model tree). The goal is to apply the state described by the token array to the document. This is implemented as a state machine where the model parser traverses through the tokens and applies changes to the document as needed.
 
 
 ## Render tree
